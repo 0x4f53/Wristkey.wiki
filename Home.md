@@ -5,8 +5,8 @@ Welcome to the Wristkey wiki! This is where you'll find valuable information on 
 ### Usage
 - Installation
 - Import data
-- Transfer to another Wristkey app via ADB
-- Transfer to another Wristkey app via Wi-Fi
+- Transfer via ADB
+- Transfer via Wi-Fi
 - Export data
 
 ### Features
