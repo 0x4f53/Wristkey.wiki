@@ -5,7 +5,8 @@ Welcome to the Wristkey wiki! This is where you'll find valuable information on 
 ### Usage
 - Installation
 - Setup
-- Transfer data
+- Transfer data via ADB
+- Transfer data via Wi-Fi
 
 ### Features
 - 2FA codes
@@ -13,6 +14,6 @@ Welcome to the Wristkey wiki! This is where you'll find valuable information on 
 
 ### Information
 - Data storage
-- [Security Policy](https://github.com/0x4f53/Wristkey/security/policy)
 - Contributing
+- [Security Policy](https://github.com/0x4f53/Wristkey/security/policy)
 - [License](https://github.com/0x4f53/Wristkey/blob/master/LICENSE)
