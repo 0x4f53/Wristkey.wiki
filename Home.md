@@ -18,3 +18,4 @@ Welcome to the Wristkey wiki! This is where you'll find valuable information on 
 - Contributing
 - [Security Policy](https://github.com/0x4f53/Wristkey/security/policy)
 - [License](https://github.com/0x4f53/Wristkey/blob/master/LICENSE)
+- [Funding](https://github.com/sponsors/0x4f53)
