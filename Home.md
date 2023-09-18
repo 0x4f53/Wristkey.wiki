@@ -13,7 +13,7 @@ Welcome to the Wristkey wiki! This is where you'll find valuable information on 
 - Wallet passes
 
 ### Information
-- [Data storage](Data-storage.md)
+- [Data storage](Data-storage)
 - Contributing
 - [Security Policy](https://github.com/0x4f53/Wristkey/security/policy)
 - [License](https://github.com/0x4f53/Wristkey/blob/master/LICENSE)
