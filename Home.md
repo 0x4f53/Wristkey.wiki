@@ -4,9 +4,10 @@ Welcome to the Wristkey wiki! This is where you'll find valuable information on 
 
 ### Usage
 - Installation
-- Setup
-- Transfer data via ADB
-- Transfer data via Wi-Fi
+- Import data
+- Transfer to another Wristkey app via ADB
+- Transfer to another Wristkey app via Wi-Fi
+- Export data
 
 ### Features
 - 2FA codes
