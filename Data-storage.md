@@ -27,4 +27,6 @@ For wallet passes, Wristkey uses a protocol I made up called "wkpass", which is 
 wkpass://<CodeType>/<Organizer>:<AttendeeName>?data=<DataToRender>&<SomeKey>=<SomeValue>...
 ```
 
-The keys and values could contain airport gate numbers, theater seat numbers and so on. Please note that Wristkey doesn't show data entries in the pass previews and only shows the first few entries. Passes are generated based on the [Google Wallet pass API](https://developers.google.com/wallet/generic/resources/pass-builder).
+The keys and values could contain airport gate numbers, theater seat numbers and so on. Please note that Wristkey doesn't show data entries in the pass previews and may only show the first few entries. 
+
+Pass features are based on the [Google Wallet pass API](https://developers.google.com/wallet/generic/resources/pass-builder). NFC passes are currently unsupported.
