@@ -13,7 +13,7 @@ Data is stored in a file format file called "wfs", short for WristkeyFS, modelle
 }
 ```
 
-This JSON is escaped, base64'd and encrypted.
+This JSON is escaped, base64'd and encrypted locally with your device MasterKey. It is also transmitted in an encrypted base64 form (but with a separate temporary AES key).
 
 ## 2FA Codes
 
