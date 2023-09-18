@@ -5,10 +5,12 @@ Data is stored in a file format file called "wfs", short for WristkeyFS, modelle
 ```json
 {
     "otpauth": [
-        "otpauth://totp/Google%20Inc%2E:0x4f%40tuta.io?secret=ASDFGHJKL&issuer=Google&counter=0&algorithm=SHA1&digits=6&period=30"
+        "otpauth://totp/Google%20LLC%2E:me%400x4f.in?secret=ASDFGHJKL&issuer=Google&algorithm=SHA1&digits=6&period=30&counter=0",
+        "otpauth://totp/GitHub%20Inc%2E:me%400x4f.in?secret=QWERTYUIOP&issuer=GitHub&algorithm=SHA1&digits=6&period=30&counter=0",
     ],
     "wkpass": [
-        "wkpass://qrcode/Informa%20PLC:Owais%20Shaikh?data=ASDFGHJKL&Description=BlackHat%20Arsenal%20USA&Time=1234567890&Seat=2A&From=BOM&To=LAX&Foo=Bar"
+        "wkpass://qrcode/Informa%20PLC:Owais%20Shaikh?data=GRG79G6P&Description=BlackHat%20Arsenal%20USA%202023&From=1691193600&To=1691625600"
+        "wkpass://qrcode/Delta%20Airlines:Owais%20Shaikh?data=ASDFGHJKL&Description=&From=BOM&To=LAX"
     ]
 }
 ```
