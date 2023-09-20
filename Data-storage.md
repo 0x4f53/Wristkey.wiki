@@ -10,7 +10,7 @@ Data is stored in a file format file called "wfs", short for WristkeyFS, modelle
     ],
     "wkpass": [
         "wkpass://qrcode/Informa%20PLC:Owais%20Shaikh?data=GRG79G6P&Description=BlackHat%20Arsenal%20USA%202023&From=1691193600&To=1691625600",
-        "wkpass://qrcode/Delta%20Airlines:Owais%20Shaikh?data=ZXCVBNM&Description=&From=BOM&To=LAX"
+        "wkpass://aztec/Delta%20Airlines:Owais%20Shaikh?data=ZXCVBNM&Description=&From=BOM&To=LAX"
     ]
 }
 ```
