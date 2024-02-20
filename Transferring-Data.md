@@ -6,7 +6,7 @@ For Bitwarden, andOTP and Aegis, make sure you export data as an unexported JSON
 
 #### Transferring data
 
-If your watch is paired to an Android phone, you can use a third-party Wear OS file manager like [myWear File Explorer](https://play.google.com/store/apps/details?id=com.mrs.wear_file_explorer) or [Nav Explorer](https://play.google.com/store/apps/details?id=com.turndapage.navexplorer) to transfer PNG / JSON files from your phone's storage to your watch.
+If you have an older Android Wear watch is paired to an Android phone, you can use a third-party Wear OS file manager like [myWear File Explorer](https://play.google.com/store/apps/details?id=com.mrs.wear_file_explorer) or [Nav Explorer](https://play.google.com/store/apps/details?id=com.turndapage.navexplorer) to transfer PNG / JSON files from your phone's storage to your watch.
 
 If your device has a camera, you can just use that to scan for QR codes.
 
@@ -18,9 +18,9 @@ If you want to transfer data from your phone to your watch, make sure both devic
 
 1. Open the app on your phone and tap on Add data. Make sure you have some data added already to transfer it. You can import from a file, enter data manually or scan a 2FA QR code.
 
-![image](https://github.com/0x4f53/Wristkey/assets/71916237/3314230c-9ca5-4d7f-877e-ab73a0ce7d13)
+![Wi-Fi Transfer screen](https://github.com/0x4f53/Wristkey/assets/71916237/3314230c-9ca5-4d7f-877e-ab73a0ce7d13)
 
-2. If you have some data, go to Add data → Transfer via Wi-Fi. If you are sending from your phone, select the 'Send' option on your phone and the 'Receive' option on your watch and scroll down to view the QR code and IP address. 
+2. If you have some data added on your phone, go to Add data → Transfer via Wi-Fi on both devices. If you are sending from your phone, select the 'Send' option on your phone and the 'Receive' option on your watch and scroll down to view the QR code and IP address. 
 
 <img src = https://github.com/0x4f53/Wristkey/assets/71916237/4a1e6131-60f3-4381-81a4-70f8f8236812 alt="send" width="500dp"><img src = https://github.com/0x4f53/Wristkey/assets/71916237/77f064fb-516d-41d4-8849-c2767f1ea898 alt="receive">
 
