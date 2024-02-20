@@ -22,8 +22,7 @@ If you want to transfer data from your phone to your watch, make sure both devic
 
 2. If you have some data, go to Add data → Transfer via Wi-Fi. If you are sending from your phone, select the 'Send' option on your phone and the 'Receive' option on your watch and scroll down to view the QR code and IP address. 
 
-![image](https://github.com/0x4f53/Wristkey/assets/71916237/4a1e6131-60f3-4381-81a4-70f8f8236812)
-![image](https://github.com/0x4f53/Wristkey/assets/71916237/77f064fb-516d-41d4-8849-c2767f1ea898)
+<img src = https://github.com/0x4f53/Wristkey/assets/71916237/4a1e6131-60f3-4381-81a4-70f8f8236812 alt="send" width="500dp"><img src = https://github.com/0x4f53/Wristkey/assets/71916237/77f064fb-516d-41d4-8849-c2767f1ea898 alt="receive">
 
 3. If your sending device is a phone, use the camera on it to scan the QR code displayed on the receiving device. If your sending device doesn't have a camera (such as your watch), just enter the IP and port displayed on the receiver in the text box.
 
