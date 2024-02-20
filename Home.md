@@ -3,7 +3,7 @@ Welcome to the Wristkey wiki! This is where you'll find valuable information on 
 - [Intro](https://github.com/0x4f53/Wristkey/#readme)
 
 ### Usage
-- Installation
+- [Installation](Installation)
 - Import data
 - Transfer via ADB
 - Transfer via Wi-Fi
