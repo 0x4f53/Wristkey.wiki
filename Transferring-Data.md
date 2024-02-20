@@ -1,6 +1,6 @@
 ## Adding items
 
-Wristkey supports importing data from multiple sources, though the procedures differ slightly for each of them. For example, for Bitwarden, a JSON file is parsed and the ```totp``` field is extracted from each account. For website QR codes, the QR Code is scanned and the resulting `otpauth://` URL is parsed.
+Wristkey supports importing data from multiple sources (such as Bitwarden, andOTP and Aegis). With Bitwarden, a JSON file is parsed and the ```totp``` field is extracted from each account. For website QR codes, the QR Code is scanned and the resulting `otpauth://` URL is parsed.
 
 #### Transferring data
 
@@ -33,7 +33,7 @@ For Wear OS devices, there are two main ways of transferring files.
 2. Connect your Android phone / tablet to your computer via USB. Then open a new terminal and run the following commands
 
     ```
-    adb connect <device ip>:4444
+    adb connect <device ip>:5555
     ```
 
 ###### ADB over Bluetooth
