@@ -15,7 +15,7 @@ Welcome to the Wristkey wiki! This is where you'll find valuable information on 
 
 ### Information
 - [Data storage](Data-storage)
-- Contributing
+- [Contributing](https://github.com/0x4f53/Wristkey/blob/master/CONTRIBUTING.md)
 - [Security Policy](https://github.com/0x4f53/Wristkey/security/policy)
 - [License](https://github.com/0x4f53/Wristkey/blob/master/LICENSE)
 - [Funding](https://github.com/sponsors/0x4f53)
