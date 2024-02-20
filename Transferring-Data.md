@@ -2,7 +2,7 @@
 
 Wristkey supports importing data from multiple sources (such as Bitwarden, andOTP and Aegis). With Bitwarden, a JSON file is parsed and the ```totp``` field is extracted from each account. For website QR codes, the QR Code is scanned and the resulting `otpauth://` URL is parsed.
 
-For Bitwarden, andOTP and Aegis, make sure you export data as an unexported JSON file, then place it on your device storage and follow the steps below to import or transfer data.
+For Bitwarden, andOTP and Aegis, make sure you export data as an unexported JSON file, then place it on your device storage and follow the steps below to import or transfer data. You can use it as a standalone app on your phone too this way.
 
 #### Transferring data
 
@@ -12,7 +12,7 @@ If your device has a camera, you can just use that to scan for QR codes.
 
 ##### From your phone
 
-If you're using Wristkey on a non-Wear OS Android device (such as an Android phone or an unknown Android smartwatch) or from a phone that isn't paired, you can browse for files on your device locally using the file picker. You can use it as a standalone app on your phone too this way.
+If you're using Wristkey on a phone that isn't paired to your wear OS watch, or on a non-Wear OS Android device (such as an Android phone or an Android-based smartwatch), you can transfer data via Wi-Fi easily.
 
 If you want to transfer data from your phone to your watch, make sure both devices are on the same Wi-Fi network. Then follow the following steps:
 
@@ -24,9 +24,9 @@ If you want to transfer data from your phone to your watch, make sure both devic
 
 <img src = https://github.com/0x4f53/Wristkey/assets/71916237/4a1e6131-60f3-4381-81a4-70f8f8236812 alt="send" width="500dp"><img src = https://github.com/0x4f53/Wristkey/assets/71916237/77f064fb-516d-41d4-8849-c2767f1ea898 alt="receive">
 
-3. If your sending device is a phone, use the camera on it to scan the QR code displayed on the receiving device. If your sending device doesn't have a camera (such as your watch), just enter the IP and port displayed on the receiver in the text box.
+3. If you're sending from your phone, use the camera on it to scan the QR code displayed on the receiving device. If you're sending from a watch or your device has no camera, just enter the IP and port displayed on the receiver in the text box.
 
-4. Wait for a few seconds for the transfer to finish. The app auto-restarts on both devices when done.
+4. Wait for a few seconds for the transfer to finish. The app will restart on both devices upon completion.
 
 If you want to transfer from your watch to your phone, simply reverse the above process.
  
