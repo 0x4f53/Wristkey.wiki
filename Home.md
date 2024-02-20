@@ -5,8 +5,6 @@ Welcome to the Wristkey wiki! This is where you'll find valuable information on 
 ### Usage
 - [Installation](Installation)
 - Import data
-- [Transfer via ADB](Transfer-via-ADB)
-- Transfer via Wi-Fi
 - Export data
 
 ### Data
