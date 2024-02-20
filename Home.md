@@ -4,7 +4,7 @@ Welcome to the Wristkey wiki! This is where you'll find valuable information on 
 
 ### Usage
 - [Installation](Installation)
-- Import data
+- [Transferring Data](Transferring-Data)
 
 ### Data
 - [Data storage](Data-storage)
