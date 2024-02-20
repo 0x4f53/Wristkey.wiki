@@ -8,13 +8,15 @@ If your watch is paired to an Android phone, you can use a third-party Wear OS f
 
 If your device has a camera, you can just use that to scan for QR codes.
 
-##### Via file picker
+##### From your phone
 
-If you're using Wristkey on a non-Wear OS Android device (such as an Android phone or an unknown Android smartwatch), you can browse for files on your device locally using the file picker.
+If you're using Wristkey on a non-Wear OS Android device (such as an Android phone or an unknown Android smartwatch), you can browse for files on your device locally using the file picker. You can use it as a standalone app on your phone too this way.
 
-For Wear OS devices, there are two main ways of transferring files.
+If you want to transfer data from your phone to your watch, make sure both devices are on the same Wi-Fi network. Then follow the following steps:
 
-##### Via ADB
+Open the 
+
+##### From your computer via ADB
 
 1. Enable ADB Debugging on your watch by going to Settings → System → About and tapping 'Build Number' 7 times.
 
@@ -26,9 +28,9 @@ For Wear OS devices, there are two main ways of transferring files.
 
 1. Connect your watch to your computer via USB. When prompted on watch, tap 'Always allow from this computer'.
 
-###### ADB over wi-Fi
+###### ADB over Wi-Fi
 
-1. Enable "ADB over Wi-Fi" on your watch by going to Settings → System → About and tapping 'Build Number' 7 times.
+1. Make sure both devices are on the same Wi-Fi network. Enable "ADB over Wi-Fi" on your watch by going to Settings → System → About and tapping 'Build Number' 7 times.
 
 2. Connect your Android phone / tablet to your computer via USB. Then open a new terminal and run the following commands
 
