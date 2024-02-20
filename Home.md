@@ -1,11 +1,10 @@
-Welcome to the Wristkey wiki! This is where you'll find valuable information on how to use the app. You can start by browsing the categories below.
+Welcome to the Wristkey wiki! This is where you'll find valuable information on how to use the app. You can start by browsing thehttps://github.com/0x4f53/Wristkey/wiki/_new categories below.
 
 - [Intro](https://github.com/0x4f53/Wristkey/#readme)
 
 ### Usage
 - [Installation](Installation)
 - Import data
-- Export data
 
 ### Data
 - [Data storage](Data-storage)
