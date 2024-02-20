@@ -1,5 +1,5 @@
 ## Play Store
-To install Wristkey quickly onto your Wear OS watch, simply open the Play Store and search for "Wristkey". All devices running Android 7.0 Nougat and above are supported.
+To install Wristkey quickly onto your Wear OS watch, simply open the Play Store and search for "Wristkey", or open [this link](https://play.google.com/store/apps/details?id=zeroxfourf.wristkey) on your watch. All devices running Android 7.0 Nougat and above are supported.
 
 ## Sideloading
 For an older device (such as the legendary LG G Watch running the [lenok2dory](https://xdaforums.com/t/port-lenok2dory-android-wear-2-0-on-lg-g-watch.3624441/) ROM), sideloading is the only way to install Wristkey.
