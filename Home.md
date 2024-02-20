@@ -11,7 +11,6 @@ Welcome to the Wristkey wiki! This is where you'll find valuable information on 
 
 ### Features
 - 2FA codes
-- Wallet passes
 
 ### Information
 - [Data storage](Data-storage)
