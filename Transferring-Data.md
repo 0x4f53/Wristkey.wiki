@@ -2,6 +2,8 @@
 
 Wristkey supports importing data from multiple sources (such as Bitwarden, andOTP and Aegis). With Bitwarden, a JSON file is parsed and the ```totp``` field is extracted from each account. For website QR codes, the QR Code is scanned and the resulting `otpauth://` URL is parsed.
 
+For Bitwarden, andOTP and Aegis, make sure you export data as an unexported JSON file, then place it on your device storage and follow the steps below to import or transfer data.
+
 #### Transferring data
 
 If your watch is paired to an Android phone, you can use a third-party Wear OS file manager like [myWear File Explorer](https://play.google.com/store/apps/details?id=com.mrs.wear_file_explorer) or [Nav Explorer](https://play.google.com/store/apps/details?id=com.turndapage.navexplorer) to transfer PNG / JSON files from your phone's storage to your watch.
@@ -10,17 +12,30 @@ If your device has a camera, you can just use that to scan for QR codes.
 
 ##### From your phone
 
-If you're using Wristkey on a non-Wear OS Android device (such as an Android phone or an unknown Android smartwatch), you can browse for files on your device locally using the file picker. You can use it as a standalone app on your phone too this way.
+If you're using Wristkey on a non-Wear OS Android device (such as an Android phone or an unknown Android smartwatch) or from a phone that isn't paired, you can browse for files on your device locally using the file picker. You can use it as a standalone app on your phone too this way.
 
 If you want to transfer data from your phone to your watch, make sure both devices are on the same Wi-Fi network. Then follow the following steps:
 
-Open the 
+1. Open the app on your phone and tap on Add data. Make sure you have some data added already to transfer it. You can import from a file, enter data manually or scan a 2FA QR code.
 
+![image](https://github.com/0x4f53/Wristkey/assets/71916237/3314230c-9ca5-4d7f-877e-ab73a0ce7d13)
+
+2. If you have some data, go to Add data → Transfer via Wi-Fi. If you are sending from your phone, select the 'Send' option on your phone and the 'Receive' option on your watch and scroll down to view the QR code and IP address. 
+
+![image](https://github.com/0x4f53/Wristkey/assets/71916237/4a1e6131-60f3-4381-81a4-70f8f8236812)
+![image](https://github.com/0x4f53/Wristkey/assets/71916237/77f064fb-516d-41d4-8849-c2767f1ea898)
+
+3. If your sending device is a phone, use the camera on it to scan the QR code displayed on the receiving device. If your sending device doesn't have a camera (such as your watch), just enter the IP and port displayed on the receiver in the text box.
+
+4. Wait for a few seconds for the transfer to finish. The app auto-restarts on both devices when done.
+
+If you want to transfer from your watch to your phone, simply reverse the above process.
+ 
 ##### From your computer via ADB
 
 1. Enable ADB Debugging on your watch by going to Settings → System → About and tapping 'Build Number' 7 times.
 
-2. Go back and tap on Developer Settings, then scroll down and enable "ADB Debugging".
+2. Go back and tap on Developer Settings, then scroll down and enable 'ADB Debugging'.
 
 3. Make sure Wristkey has storage permissions. On your watch, go to Settings → Apps & notifications → App info → Wristkey → Permissions and enable 'Storage'.
 
@@ -30,7 +45,7 @@ Open the
 
 ###### ADB over Wi-Fi
 
-1. Make sure both devices are on the same Wi-Fi network. Enable "ADB over Wi-Fi" on your watch by going to Settings → System → About and tapping 'Build Number' 7 times.
+1. Make sure both devices are on the same Wi-Fi network. Enable 'ADB over Wi-Fi' on your watch by going to Settings → System → About and tapping 'Build Number' 7 times.
 
 2. Connect your Android phone / tablet to your computer via USB. Then open a new terminal and run the following commands
 
@@ -42,7 +57,7 @@ Open the
 
 1. Enable Bluetooth Debugging on your watch in Developer Options.
 
-2. Now on your Android phone / tablet, open the Wear OS app and tap the top right mennu button and tap on 'Settings'.
+2. Now on your Android phone / tablet, open the Wear OS app and tap the top right menu button and tap on 'Settings'.
 
 3. Enable 'Debugging over Bluetooth'. You’ll should see
 
