@@ -78,7 +78,7 @@ If you want to transfer from your watch to your phone, simply reverse the above 
     Target: connected
     ```
 
-Place the exported JSON file on the main directory of your watch (/sdcard/) via the following commands
+Place your exported JSON file on the main directory of your watch (/sdcard/) via the following commands
 
 ```
 adb push <file>.<extension> /data/local/tmp
