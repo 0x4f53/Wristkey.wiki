@@ -6,7 +6,7 @@ For Bitwarden, andOTP and Aegis, make sure you export data as an unexported JSON
 
 #### Transferring data
 
-If you have an older Android Wear watch is paired to an Android phone, you can use a third-party Wear OS file manager like [myWear File Explorer](https://play.google.com/store/apps/details?id=com.mrs.wear_file_explorer) or [Nav Explorer](https://play.google.com/store/apps/details?id=com.turndapage.navexplorer) to transfer PNG / JSON files from your phone's storage to your watch.
+If you have an older Android Wear watch is paired to an Android phone, you can use a third-party Wear OS file manager like [myWear File Explorer](https://play.google.com/store/apps/details?id=com.mrs.wear_file_explorer) or [Nav Explorer](https://play.google.com/store/apps/details?id=com.turndapage.navexplorer) to transfer JSON files from your phone's storage to your watch.
 
 If your device has a camera, you can just use that to scan for QR codes.
 
@@ -77,3 +77,25 @@ If you want to transfer from your watch to your phone, simply reverse the above 
     Host: connected
     Target: connected
     ```
+
+Place the exported JSON file on the main directory of your watch (/sdcard/) via the following commands
+
+```
+adb push <file>.<extension> /data/local/tmp
+adb shell run-as app.wristkey cp /data/local/tmp/<file>.<extension> files/
+```
+
+If you get an error such as the one below:
+```
+cp: files/<file>.<extension>: No such file or directory
+```
+or
+```
+cp: files/: Is a directory
+```
+
+simply create the directory by typing
+
+```
+adb shell run-as app.wristkey mkdir files
+```
