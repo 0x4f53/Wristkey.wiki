@@ -4,13 +4,13 @@ Wristkey supports importing data from multiple sources (such as Bitwarden, andOT
 
 For Bitwarden, andOTP and Aegis, make sure you export data as an unexported JSON file, then place it on your device storage and follow the steps below to import or transfer data. You can use it as a standalone app on your phone too this way.
 
-#### Transferring data
+## Transferring data
 
 If you have an older Android Wear watch is paired to an Android phone, you can use a third-party Wear OS file manager like [myWear File Explorer](https://play.google.com/store/apps/details?id=com.mrs.wear_file_explorer) or [Nav Explorer](https://play.google.com/store/apps/details?id=com.turndapage.navexplorer) to transfer JSON files from your phone's storage to your watch.
 
 If your device has a camera, you can just use that to scan a 2FA QR code.
 
-##### From your phone
+### From your phone
 
 If you're using Wristkey on a phone to your Wear OS watch, or on a non-Wear OS Android device (such as an Android phone or an Android-based smartwatch), you can transfer data via Wi-Fi easily. This does not require the devices to be paired via Bluetooth.
 
@@ -30,7 +30,7 @@ If you want to transfer data from your phone to your watch, make sure both devic
 
 If you want to transfer from your watch to your phone, simply reverse the above process.
  
-##### From your computer via ADB
+### From your computer via ADB
 
 1. Enable ADB Debugging on your watch by going to Settings → System → About and tapping 'Build Number' 7 times.
 
@@ -38,11 +38,11 @@ If you want to transfer from your watch to your phone, simply reverse the above 
 
 3. Make sure Wristkey has storage permissions. On your watch, go to Settings → Apps & notifications → App info → Wristkey → Permissions and enable 'Storage'.
 
-###### ADB over USB
+#### ADB over USB
 
 1. Connect your watch to your computer via USB. When prompted on watch, tap 'Always allow from this computer'.
 
-###### ADB over Wi-Fi
+#### ADB over Wi-Fi
 
 1. Make sure both devices are on the same Wi-Fi network. Enable 'ADB over Wi-Fi' on your watch by going to Settings → System → About and tapping 'Build Number' 7 times.
 
@@ -52,7 +52,7 @@ If you want to transfer from your watch to your phone, simply reverse the above 
     adb connect <device ip>:5555
     ```
 
-###### ADB over Bluetooth
+#### ADB over Bluetooth
 
 1. Enable Bluetooth Debugging on your watch in Developer Options.
 
