@@ -8,7 +8,7 @@ For Bitwarden, andOTP and Aegis, make sure you export data as an unexported JSON
 
 If you have an older Android Wear watch is paired to an Android phone, you can use a third-party Wear OS file manager like [myWear File Explorer](https://play.google.com/store/apps/details?id=com.mrs.wear_file_explorer) or [Nav Explorer](https://play.google.com/store/apps/details?id=com.turndapage.navexplorer) to transfer JSON files from your phone's storage to your watch.
 
-If your device has a camera, you can just use that to scan for QR codes.
+If your device has a camera, you can just use that to scan a 2FA QR code.
 
 ##### From your phone
 
