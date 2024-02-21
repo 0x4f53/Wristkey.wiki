@@ -12,7 +12,7 @@ If your device has a camera, you can just use that to scan a 2FA QR code.
 
 ### From your phone
 
-If you're using Wristkey on a phone to your Wear OS watch, or on a non-Wear OS Android device (such as an Android phone or an Android-based smartwatch), you can transfer data via Wi-Fi easily. This does not require the devices to be paired via Bluetooth.
+If you're using Wristkey on your Wear OS watch, or on a non-Wear OS Android device (such as an Android phone or an Android-based smartwatch), you can transfer data via Wi-Fi easily. This does not require the devices to be paired via Bluetooth.
 
 If you want to transfer data from your phone to your watch, make sure both devices are on the same Wi-Fi network. Then follow the following steps:
 
