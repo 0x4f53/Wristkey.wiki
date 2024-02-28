@@ -103,7 +103,7 @@ adb shell run-as app.wristkey mkdir files/
 delete the file when done
 
 ```
-adb shell rm /data/local/tmp/$file
+adb shell rm /data/local/tmp/<file>
 ```
 or
 ```
