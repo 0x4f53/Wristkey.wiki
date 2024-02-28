@@ -81,13 +81,13 @@ If you want to transfer from your watch to your phone, simply reverse the above 
 Place your exported JSON file on the main directory of your watch (/sdcard/) via the following commands
 
 ```
-adb push <file>.<extension> /data/local/tmp
-adb shell run-as app.wristkey cp /data/local/tmp/<file>.<extension> files/
+adb push <file>/data/local/tmp/
+adb shell run-as app.wristkey cp /data/local/tmp/<file> files/
 ```
 
 If you get an error such as the one below:
 ```
-cp: files/<file>.<extension>: No such file or directory
+cp: files/<file>: No such file or directory
 ```
 or
 ```
@@ -97,5 +97,15 @@ cp: files/: Is a directory
 simply create the directory by typing
 
 ```
-adb shell run-as app.wristkey mkdir files
+adb shell run-as app.wristkey mkdir files/
+```
+
+delete the file when done
+
+```
+adb shell rm /data/local/tmp/$file
+```
+or
+```
+adb shell run-as app.wristkey rm -rf files/
 ```
